@@ -17,6 +17,6 @@ See the [official Spicetify guide](https://spicetify.app/docs/getting-started) f
 
 ### 5. Make sure that **Local bridge** is enabled in mod settings.
 
-### 6. Play any song, the in-game card should show now the currently playing song.
+### 6. Play any song, the in-game card should now show the currently playing song.
 
 ![In-game screenshot](screenshot.png)

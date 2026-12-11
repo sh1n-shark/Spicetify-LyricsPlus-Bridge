@@ -1,0 +1,10 @@
+[
+  {
+     "name": "Spicetify-LyricsPlus-Bridge",
+     "description": "Bridges the currently playing spotify song data to minecraft LyricsPlus mod.",
+     "preview": "preview.png",
+     "main": "lyricsPlusBridge.js",
+     "readme": "README.md",
+     "tags": ["minecraft","lyrics","lyricsplus","minecraft mod","mod","bridge"]
+  }
+]
